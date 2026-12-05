@@ -73,3 +73,25 @@ gradle :app:assembleRelease
 # or Android App Bundle:
 gradle :app:bundleRelease
 ```
+
+---
+
+## 5. Automated GitHub Release Downloads
+
+A GitHub Actions workflow at `.github/workflows/android-release.yml` builds and signs the Android release APK, verifies its signature, and publishes it as `OpenHarnex.apk` when a version tag such as `v1.0.0` is pushed.
+
+### One-time signing setup
+
+In **Settings → Secrets and variables → Actions**, add these repository secrets:
+
+- `ANDROID_KEYSTORE_BASE64`: Base64-encoded contents of your private Android upload keystore.
+- `ANDROID_KEYSTORE_PASSWORD`: Keystore password.
+- `ANDROID_KEY_PASSWORD`: Key password.
+
+Never commit the keystore or passwords to the repository or share them in chat.
+
+### Download
+
+After the first successful signed release, the latest APK can be downloaded directly here:
+
+https://github.com/benigem/openharnex.app/releases/latest/download/OpenHarnex.apk
