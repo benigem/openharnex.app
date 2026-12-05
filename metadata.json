@@ -1,0 +1,6 @@
+{
+  "name": "OpenHarnex",
+  "description": "Offline-first native Android AI client with multi-provider management, encrypted local API key vault, streaming markdown chat, and extensible provider catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
